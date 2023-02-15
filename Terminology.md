@@ -4,6 +4,6 @@ Words and phrases that are commonly used throughout this document are defined an
 
 **Child (and Parent) Objects** – From the Unity manual [[9]](https://docs.unity3d.com/Manual/Hierarchy.html): “Unity uses a concept called Parenting. When you create a group of GameObjects, the topmost GameObject or Scene is called the ‘parent GameObject’, and all GameObjects grouped underneath it are called ‘child GameObjects’ or ‘children’. [...] To make any GameObject the ‘child’ of another, drag and drop the intended child GameObject onto the intended parent GameObject in the Hierarchy.”
 
-**DAW** – A digital audio workstation (DAW) is a software for producing music and working with MIDI. Com- mon DAWs include Garageband, Ableton Live, Pro Tools, Fruity Loops, and Cubase.
+**DAW** – A digital audio workstation (DAW) is a software for producing music and working with MIDI. Common DAWs include Garageband, Ableton Live, Pro Tools, Fruity Loops, and Cubase.
 
 to be continued...
